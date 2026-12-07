@@ -6,7 +6,7 @@ developer tells themselves right before shipping on a Friday.
 
 import os
 
-LINE = "It's Friday, the tests are green, and if anything breaks, Monday-me is basically a different person with the same password."
+LINE = "It's Friday, the tests are green, and if it breaks in prod, Monday-me is a different person with the same password."
 
 
 def main() -> None:
